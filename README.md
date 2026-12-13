@@ -2,7 +2,9 @@
 
 One-line excuse for being late — make.fun competition entry (u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64).
 
-[![competition](https://make.fun/badge/competition.svg)](https://make.fun/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64) [![entry](https://make.fun/badge/entry.svg)](https://make.fun/sarivenia84-netizen/late-excuse-1213/reward.svg) [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![make.fun · u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/sarivenia84-netizen/late-excuse-1213/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/leaderboard)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/sarivenia84-netizen/late-excuse-1213/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64)
 
 `main.py` writes one line to `/output/entry.txt`:
 
